@@ -17,11 +17,17 @@ To get a result the vision we must do this following step :
 
 ## Get data and Labelling
 Using python file getData.py run the code
-``` python getData.py ```
-And yolo mark to get labelling or marking the custom object you can get:
-``` git clone https://github.com/AlexeyAB/Yolo_mark.git ```
+``` 
+python getData.py 
+``` 
+and yolo mark to get labelling or marking the custom object you can get:
+```
+git clone https://github.com/AlexeyAB/Yolo_mark.git
+```
 
 
 ## After install all requirements you can get or clone from 
-``` git clone https://github.com/AlexeyAB/darknet.git ```
+``` 
+git clone https://github.com/AlexeyAB/darknet.git
+```
 
